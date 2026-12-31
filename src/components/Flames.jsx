@@ -6,7 +6,7 @@ const Flames = () => {
   const [show, setShow] = useState("");
 
   function handleCalculation() {
-    if (!name1 || !name2) {
+    if (!name1.trim() || !name2.trim()) {
       setShow("Please Enter valid input");
       return;
     }
